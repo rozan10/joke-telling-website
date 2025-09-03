@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joke</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  
+  <form action="/joke" method="post">
+    <input type="submit" value="Get Joke" formaction="/joke">
+  </form>
+
+  <% if (joke) { %>
+    <p><%= joke %></p>
+  <% } else { %>
+    <p>Can't find a joke for you! You are a joke yourself! 😂</p>
+  <% } %>
+</body>
+</html>
